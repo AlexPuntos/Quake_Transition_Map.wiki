@@ -1,3 +1,5 @@
+Transition's final iteration has been completed and is ready for play. The latest release can be downloaded in the "Releases" section of this repository (direct link: ).
+
 # Walkthrough Video
 [![Transition -- Release Version Walkthrough](https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fyoutu.be%2F5gCsRFSf8T8%3Fsi%3D_-wwG9Btbm5FBoDV)](https://youtu.be/5gCsRFSf8T8?si=_-wwG9Btbm5FBoDV)
 
