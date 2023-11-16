@@ -12,7 +12,7 @@ A small room on the Eastern wing of the second floor. Filled with control panels
 <img width="960" alt="control" src="https://github.com/AlexPuntos/Quake_Transition_Map/assets/116763279/3fad91f1-58c1-4fff-a41a-58be9de513ea">
 
 ### Staff Lounge
-A small room on the Eastern wing of the second floor. A table and counter with tools, and a Super Shotgun in the center.
+A small room on the Eastern wing of the second floor. A table, a counter with tools, and a Super Shotgun in the center.
 <img width="960" alt="staff room" src="https://github.com/AlexPuntos/Quake_Transition_Map/assets/116763279/3a4fc507-44fa-4119-852f-b304df35ed69">
 
 ### Rest Area
